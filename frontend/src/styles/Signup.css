@@ -1,0 +1,51 @@
+.signup-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+.signup-box {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  width: 320px;
+}
+
+.signup-box label {
+  font-weight: bold;
+  margin-top: 10px;
+  display: block;
+}
+
+.signup-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Password toggle */
+.password-field {
+  position: relative;
+}
+
+.password-field span {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.signup-box button {
+  width: 100%;
+  padding: 10px;
+  background: #ff758c;
+  color: white;
+  border: none;
+  margin-top: 15px;
+  border-radius: 6px;
+}

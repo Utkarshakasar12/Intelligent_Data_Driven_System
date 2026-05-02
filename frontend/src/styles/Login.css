@@ -1,0 +1,64 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+  font-family: Arial;
+}
+
+.login-left {
+  flex: 1;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 50px;
+}
+
+.login-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+  background: #f5f7fa;
+}
+
+.login-box label {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.login-box input {
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Password field */
+.password-field {
+  position: relative;
+}
+
+.password-field span {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  cursor: pointer;
+  color: #243b55;
+  font-size: 14px;
+}
+
+.login-box button {
+  margin-top: 15px;
+  padding: 12px;
+  background: #243b55;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background: #141e30;
+}
